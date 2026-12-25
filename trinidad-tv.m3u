@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 group-title="Trinidad and Tobago",TTT
+http://broadpeakvip.airlinktt.co/live/smil:TTT.smil/playlist.m3u8
+#EXTINF:-1 group-title="Trinidad and Tobago",CNC3
+http://broadpeakvip.airlinktt.co/live/smil:CNC3.smil/playlist.m3u8
+#EXTINF:-1 group-title="Trinidad and Tobago",TV6
+http://broadpeakvip.airlinktt.co/live/smil:TV6.smil/playlist.m3u8
+#EXTINF:-1 group-title="Trinidad and Tobago",Synergy TV
+http://httpstreamer01.dc1.airlinktt.co/ottorigin05/live/smil:SYNERGY.smil/chunklist_b1160000_slen.m3u8
+#EXTINF:-1 group-title="Trinidad and Tobago",Trinity TV
+http://broadpeakvip.airlinktt.co/live/smil:TRINITY_TV.smil/playlist.m3u8
